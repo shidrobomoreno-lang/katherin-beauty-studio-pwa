@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#D9C2A6">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Katherin Beauty">
+
+  <title>Katherin Terán Beauty Studio</title>
+
+  <link rel="icon" type="image/png"
+    href="https://i.ibb.co/vCYQTtPy/katherin-beauty-icon-180.png">
+  <link rel="apple-touch-icon"
+    href="https://i.ibb.co/vCYQTtPy/katherin-beauty-icon-180.png">
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 25px 14px;
+      background: #f5efe5;
+      color: #66533f;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    .tarjeta {
+      max-width: 430px;
+      margin: 25px auto;
+      padding: 30px 20px;
+      background: white;
+      border: 2px solid #c6a36b;
+      border-radius: 24px;
+      box-shadow: 0 8px 22px #00000012;
+    }
+    .marca {
+      color: #a78349;
+      font: bold 29px/1.15 Georgia, serif;
+    }
+    .logo {
+      width: 90px;
+      height: 90px;
+      object-fit: contain;
+      margin-bottom: 15px;
+    }
+    .mensaje {
+      margin-top: 25px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="tarjeta">
+    <img class="logo"
+      src="https://i.ibb.co/vCYQTtPy/katherin-beauty-icon-180.png"
+      alt="Katherin Beauty Studio">
+    <div class="marca">Katherin Terán<br>Beauty Studio</div>
+    <p class="mensaje">
+      Tu tarjeta VIP digital estará disponible aquí.
+    </p>
+    <p id="estado">Preparando tu tarjeta...</p>
+  </main>
+
+  <script>
+    const parametros = new URLSearchParams(location.search);
+    const token = parametros.get("t");
+
+    document.getElementById("estado").textContent =
+      token ? "Conectando con tu tarjeta VIP..." :
+      "Accede mediante el enlace personal de tu tarjeta.";
+  </script>
+</body>
+</html>
