@@ -60,13 +60,24 @@
     <p id="estado">Preparando tu tarjeta...</p>
   </main>
 
-  <script>
-    const parametros = new URLSearchParams(location.search);
-    const token = parametros.get("t");
+<script>
+  const parametros = new URLSearchParams(location.search);
+  const token = parametros.get("t");
 
+  const URL_GOOGLE_SCRIPT =
+    "https://script.google.com/macros/s/AKfycbyozQjBQ9jGp1bvxRC0JaJ1FkUMQmSTba5jQCu8_bWfq50RbmlRKm5qbz30gsTduK9n/exec";
+
+  if (token) {
     document.getElementById("estado").textContent =
-      token ? "Conectando con tu tarjeta VIP..." :
+      "Abriendo tu tarjeta VIP...";
+
+    location.replace(
+      URL_GOOGLE_SCRIPT + "?t=" + encodeURIComponent(token)
+    );
+  } else {
+    document.getElementById("estado").textContent =
       "Accede mediante el enlace personal de tu tarjeta.";
-  </script>
+  }
+</script>
 </body>
 </html>
