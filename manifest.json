@@ -1,0 +1,19 @@
+{
+  "name": "Katherin Terán Beauty Studio",
+  "short_name": "Katherin Beauty",
+  "description": "Tarjeta VIP digital de Katherin Terán Beauty Studio",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5efe5",
+  "theme_color": "#D9C2A6",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/vCYQTtPy/katherin-beauty-icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
